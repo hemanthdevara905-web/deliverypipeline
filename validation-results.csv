@@ -1,0 +1,4 @@
+test_id,test_case,expected_result,observed_result,evidence,pass_fail
+T01,Normal input,VALIDATION PASSED,Record after execution,Terminal output,Pending
+T02,Empty data rows,VALIDATION FAILED,Record after execution,Terminal output,Pending
+T03,Negative duration,VALIDATION FAILED,Record after execution,Terminal output,Pending

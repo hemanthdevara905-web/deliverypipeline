@@ -1,0 +1,25 @@
+run_id,stage,status,duration_seconds,version
+RUN-0001,processing,pending,32,Version 1
+RUN-0002,build,success,39,Version 1
+RUN-0003,testing,failed,46,Version 1
+RUN-0004,deployment,pending,53,Version 1
+RUN-0005,processing,success,60,Version 1
+RUN-0006,build,failed,67,Version 1
+RUN-0007,testing,pending,74,Version 1
+RUN-0008,deployment,success,81,Version 1
+RUN-0009,processing,failed,88,Version 2
+RUN-0010,build,pending,95,Version 2
+RUN-0011,testing,success,102,Version 2
+RUN-0012,deployment,failed,109,Version 2
+RUN-0013,processing,pending,26,Version 2
+RUN-0014,build,success,33,Version 2
+RUN-0015,testing,failed,40,Version 2
+RUN-0016,deployment,pending,47,Version 2
+RUN-0017,processing,success,54,Version 3
+RUN-0018,build,failed,61,Version 3
+RUN-0019,testing,pending,68,Version 3
+RUN-0020,deployment,success,75,Version 3
+RUN-0021,processing,failed,82,Version 3
+RUN-0022,build,pending,89,Version 3
+RUN-0023,testing,success,96,Version 3
+RUN-0024,deployment,failed,103,Version 3
